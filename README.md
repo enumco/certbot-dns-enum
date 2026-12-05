@@ -2,7 +2,7 @@
 
 [enum](https://enum.co) DNS Authenticator plugin for [Certbot](https://certbot.eff.org).
 
-This plugin automates the process of completing a `dns-01` challenge by creating, and subsequently removing, TXT records using the enum API. It supports wildcard certificates.
+This plugin automates the process of completing a `dns-01` challenge by creating, and subsequently removing, TXT records using the enum API. It waits until enum has carried out each change before it continues, and fails with enum's reason when a change fails. It supports wildcard certificates.
 
 ## Installation
 
